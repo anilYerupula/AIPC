@@ -1,0 +1,23 @@
+# Secrets and private configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.key
+*service-account*.json
+
+# Dependencies
+node_modules/
+.venv/
+
+# Generated files
+.next/
+dist/
+build/
+__pycache__/
+*.log
+
+# Windows
+Thumbs.db
