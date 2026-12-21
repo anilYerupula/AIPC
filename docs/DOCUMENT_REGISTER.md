@@ -69,3 +69,7 @@ The links above are source pointers, **not** GitHub copies. Large image-based PD
 4. Before a requirement change, record impacted BR/FR IDs, DGR gate, owner, tests and an explicit decision.
 5. No publicly operational service or achievement claim unless independently supportable and authorized.
 6. Never publish records containing personally identifiable information, access credentials, private case data or sensitive professional evidence.
+
+
+## 2026-12-21 — Requirements handover v0.2
+[Latest stakeholder scope and SDLC handover](https://github.com/anilYerupula/AIPC/blob/main/docs/sdlc-working-baselines/AIPC_Requirements_Handover_v0.2.md) · [Drive copy](https://drive.google.com/file/d/1J8iNfBPay5j3nk3YaTyxpNe-d1Oi4_zT/view). Records service tiers, neutral referrals, removal of monthly instalments and deferred live financial integration. Read alongside preserved BRD v1.0, PRD v1.0 and DGR v0.3; next revisions pending.
