@@ -1,5 +1,9 @@
 # Changelog — AIPC Website Revamp Documentation
 
+## 2026-12-22 — Chairman’s website proposal v1.0
+
+Added the [website proposal](docs/stakeholder-presentations/Chairman_Website_Proposal_v1.0.md) and [speaking script](docs/stakeholder-presentations/Chairman_Presenter_Notes_v1.0.md). The [document register](docs/DOCUMENT_REGISTER.md) links the editable deck, PDF and printable Word notes. A district legal aid search illustrates a proposed English and Telugu demonstration in Telangana. The proposal leaves the requirements baselines and earlier presentations intact. Live services, a pilot and payments still require separate decisions.
+
 ## 2026-12-22 — App feature walkthrough v1.0
 
 Added the [feature walkthrough and presenter notes](docs/stakeholder-presentations/App_Feature_Walkthrough_v1.0.md) and linked the editable PowerPoint and PDF in the [document register](docs/DOCUMENT_REGISTER.md). A fictional shop owner illustrates the proposed public guide, private follow-up, professional review, referrals, fellowship, participation and outcome tracking. No production service, real banking activity, approved pilot or baseline change follows from this demonstration.
