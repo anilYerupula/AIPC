@@ -1,0 +1,36 @@
+# AIPC | Research Questions Register
+**AIPC-IVSPR-02 · v0.1 · 18 December 2026 · Draft / open**
+
+Central RQ00: What distinct and demonstrable value does AIPC provide, to whom, and how should the website communicate and deliver that value? All questions open unless explicitly scoped below. P0 = prerequisite for factual claims or safe service; P1 = required for design validation; P2 = expansion research. E IDs refer to companion inventory; G IDs to gap register. Owner roles proposed, not assigned. The register is a task-level research map, not approved functional requirements.
+
+| ID / WS / priority | Research question | Method and evidence required | Closure output / design decision |
+|---|---|---|---|
+| RQ01 / 01 / P0 | What is AIPC’s official mandate, affiliation, authority and legal/organizational identity? | E03/E05/E09/E11/E23/E34/E35; signed constituting document, current appointment and delegated authority | Source-linked mandate, affiliation and non-government boundary; G01 |
+| RQ02 / 01 / P0 | Which objectives are historical, current, aspirational or formally authorized? | Compare dated official pages and strategy records; approval minutes | Mandate/strategy/status matrix; G01 |
+| RQ03 / 01 / P0 | What services actually operate, where, through whom, with what eligibility? | Owner attestation, approved SOPs, case records and verified entry routes; E06/E34–E36 | Service truth table; G02 |
+| RQ04 / 02 / P1 | Who counts as a professional for statistics, platform discovery and fellowship respectively? | NCO 2015, PLFS, education/training and regulator definitions; E13/E15/E37 | Crosswalk with separate dimensions; G05 |
+| RQ05 / 02 / P1 | What is the measurable scale and distribution by occupation, state, employment and career stage? | Official microdata/metadata, sampling weights and denominators; no added overlapping counts | Reproducible statistical annex; G05 |
+| RQ06 / 03 / P0 | Who actually visits public site and service application? | De-identified analytics, intake records, query logs, consented interviews; E02/E06 | Observed visitor and service-task clusters; G03 |
+| RQ07 / 03 / P1 | What needs and barriers affect potential users, including nonmembers and underserved users? | Task reconstruction, accessibility/language observation; no political profiling | Evidence-based needs and jobs; G03/G04 |
+| RQ08 / 03 / P1 | What needs do experts, mentors, fellows, coordinators and editors have? | Operator interviews and process walkthroughs | Actor needs, workload and accessibility; G06 |
+| RQ09 / 04 / P1 | Which government, professional-body, nonprofit, peer and commercial alternatives solve each task? | Official eligibility, scope, fees, languages, coverage and verified pathways; E38–E41 | Task-based comparator matrix; G07 |
+| RQ10 / 04 / P1 | What remains unresolved after alternatives, and why? | Actual user journeys and service/referral outcome data | Additionality vs duplication; G07 |
+| RQ11 / 05 / P0 | Which value is distinct, relevant and demonstrable for each service task? | RQ01–10 synthesis; counterexamples and evidence strength | Value map; do not claim unique market position; G02/G03/G07 |
+| RQ12 / 05 / P0 | What services should be delivered, partnered, referred, piloted or deferred? | Candidate catalogue scored on need, fit, capacity, risk, additionality and cost | Status-labelled service catalogue; DGR-009/017 |
+| RQ13 / 05 / P0 | Which service access rules are justified, including fellowship benefits, allowance and pricing? | E23–E26; service equity tests and approved terms | Explicit boundaries, no preferential public assistance; DGR-004/014/016/018; G08 |
+| RQ14 / 06 / P0 | What staff, credentials, quality checks, escalation and support are needed end to end? | Service blueprint, staffing/availability inventory, queue simulation | Approved service SOP and responsibility matrix; DGR-005/007/009/019–024; G06 |
+| RQ15 / 06 / P0 | What are unit costs, budget, funding and sensitivity to demand and volunteer shortfall? | Actual committed funding, cost inputs, capacity scenarios | Cost per resolved case, funding gate; DGR-008/012; G09 |
+| RQ16 / 06 / P1 | What pilot geography, domains, languages and referral coverage are viable? | Readiness assessment and task demand; E01/E23 | Telangana scope proposal, activation criteria; DGR-013; G10 |
+| RQ17 / 07 / P0 | What legal/regulatory obligations apply to each service, credential, AI response, financial flow and data purpose? | Current statutes/notifications, professional-body rules, counsel opinion, data flow | Applicability/commencement matrix and launch blockers; G11/G12 |
+| RQ18 / 07 / P0 | How can public, account, fellowship, donation and voluntary policy activities remain separate? | Permission/data-flow tests, consent comprehension, grievance and denial tests | Boundary and audit controls; DGR-011; G08/G11 |
+| RQ19 / 07 / P0 | What risk controls make referrals, AI retrieval/clustering and professional advice accountable? | Expert validation, negative cases, escalation and complaints SOP | Safety test plan, scope and release criteria; G06/G11 |
+| RQ20 / 08 / P1 | How have professionals, knowledge and institutions intersected in India's development? | Archives, legislative records, historical scholarship, multi-actor attribution | Evidence-linked neutral historical timeline; G13 |
+| RQ21 / 08 / P0 | What activities/outputs/outcomes can be attributed to AIPC since founding? | Dated programme records, publications, external receipt/adoption and outcome data | Claims/outcome register; distinguish history before AIPC; G14 |
+| RQ22 / 09 / P1 | What is presently communicated, missing, stale, inaccessible or unsupported on live site and v1.6? | URL inventory, dated screenshots, content/claim review; E06/E33/E34 | Page-level audit and editorial action matrix; G15 |
+| RQ23 / 09 / P1 | How should factual identity, purpose, services, limits and results be explained? | RQ01/03/11/21/22 synthesis; plain-language draft and claim review | Narrative architecture and content model; G15 |
+| RQ24 / 10 / P0 | Can actual users accurately explain who operates the site, what is available, eligibility/cost and limits? | Unprompted comprehension, teach-back, neutral scenarios and observation | Recorded evidence and revisions; G16 |
+| RQ25 / 10 / P0 | Can people complete critical tasks equitably without unwanted sign-up or political participation? | Moderated usability, mobile/low bandwidth, screen-reader and language tests | Task-level results, defects and release gates; G16 |
+| RQ26 / 10 / P1 | How can pilot outcomes and service quality be monitored without harmful or misleading metrics? | Outcome definitions, feedback audit, missingness, cost and quality review | Measurement dictionary, baseline and review protocol; DGR-017; G14/G16 |
+
+## Register maintenance
+For each question log current status (open / desk-supported / fieldwork required / reviewed / resolved / blocked), evidence IDs, actual finding, competing evidence, confidence, reviewer/date and change request or no-change rationale. Do not close RQ00 until RQ01–26 are dispositioned and findings meet service and communication validation gates. A question may close with a documented unknown or defer decision, not invented data.
