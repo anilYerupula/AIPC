@@ -50,11 +50,11 @@ These are statements, proposals and internal records. Claims therein are **not a
 | Material | Location / handling |
 |---|---|
 | High-fidelity homepage prototype **v1.6** | [Drive HTML](https://drive.google.com/file/d/1eWzNfAMJ2YvfiTClzh2WTspdwYbGN5xi/view) — existing rendered prototype; not modified or duplicated by this documentation update |
-| AIPC Vision 2029 (scanned presentation) | [Drive](https://drive.google.com/file/d/1KXyC4XMOpmvLVbQVOFKhPSrWem_pOCQ5/view) |
+| AIPC Vision 2029 (scanned presentation) | [Drive](https://drive.google.com/file/d/1KXyC4XMOpmvLVbqVOFKhPSrWem_pOCQ5/view) |
 | AIPC History and Present (scanned) | [Drive](https://drive.google.com/file/d/18_sO-unW7JCBWgoDIUyGRWob1EVitJ-9/view) |
 | Chairman's inaugural message | [Drive](https://drive.google.com/file/d/1721gNzAVgoUZk8GfulhvM1_hORwcV0_C/view) |
 | AIPC — Presentation to Party 1 | [Drive](https://drive.google.com/file/d/168PEkKDiDK2MT6u5XSxgDjWjRJ4hTiKf/view) |
-| AIPC — Presentation to Party 2 | [Drive](https://drive.google.com/file/d/18BiemJmU8meQ4fsFc5uyHUvI0Hol55E/view) |
+| AIPC — Presentation to Party 2 | [Drive](https://drive.google.com/file/d/18BiemJmU8meQ4fsFc5uyHUvG0f5vlsbo/view) |
 | Making AIPC party's strongest professional force | [Drive](https://drive.google.com/file/d/1BXZn5Jrtw-tlLRMuSQMzWXvuI0Hol55E/view) |
 | AIPC website tester report | [Drive](https://drive.google.com/file/d/1nabkLdsJXoYpwR6-JkmFWnRqdieQwqF0/view) |
 | Source research papers / comparative research | [Research Drive folder](https://drive.google.com/drive/folders/1auV08jsQvZ4gBVpBk1soVtFG7nEAkW_Q) |
