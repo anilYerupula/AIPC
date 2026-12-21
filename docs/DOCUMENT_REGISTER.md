@@ -1,10 +1,27 @@
 # AIPC — Document and Version Register
 
-**Maintained:** 21 December 2026 · **Status:** Working inventory; not document-approval evidence.
+**Updated 22 December 2026.** This is a working inventory. Approval must be recorded separately.
 
 This register records the project assets that inform current SDLC and research, with the distinction between copied readable text and original formatted files.
 
-## New research package: IVSPR v0.1
+## Current requirements and leadership review
+
+Read [handover v0.2](sdlc-working-baselines/AIPC_Requirements_Handover_v0.2.md) alongside BRD v1.1. Earlier records remain available below. Use the product and governance revisions as working drafts pending review.
+
+| GitHub text | Kiwik Drive editable file | Kiwik Drive companion | Status |
+|---|---|---|---|
+| [BRD v1.1](sdlc-working-baselines/BRD_v1.1.md) | [AIPC_BRD_v1.1.docx](https://docs.google.com/document/d/1zS8vwj4QGi0cy2T5blOokLxjzEg1qnzi/edit?usp=drivesdk&ouid=115477470536220632928&rtpof=true&sd=true) | [AIPC_BRD_v1.1.md](https://docs.google.com/document/d/1ql8P-r635pO2wFK6otW8TSLldrjW7A80/edit?usp=drivesdk&ouid=115477470536220632928&rtpof=true&sd=true) | 21 December draft retained unchanged. |
+| [BRD validation v1.0](sdlc-working-baselines/BRD_v1.1_Validation.md) | [AIPC_BRD_v1.1_Validation.docx](https://docs.google.com/document/d/1WURZn_odloFBquBqnZdZUYdV9FDww_I7/edit?usp=drivesdk&ouid=115477470536220632928&rtpof=true&sd=true) | [AIPC_BRD_v1.1_Validation.md](https://docs.google.com/document/d/1L8yuGkBelOaomGhOPm8kdqaEPaJRvEKm/edit?usp=drivesdk&ouid=115477470536220632928&rtpof=true&sd=true) | Review against H01–H15 with source limitations. |
+| [PRD v1.1](sdlc-working-baselines/PRD_v1.1.md) | [AIPC_PRD_v1.1.docx](https://docs.google.com/document/d/1HR3m_-sBLtbnjGEAauPCHe__4U8pHgES/edit?usp=drivesdk&ouid=115477470536220632928&rtpof=true&sd=true) | [AIPC_PRD_v1.1.md](https://docs.google.com/document/d/1foWetB2Bbly6dFG3gTTrGoZ55EOtuk2Y/edit?usp=drivesdk&ouid=115477470536220632928&rtpof=true&sd=true) | 44 functional requirements, nine quality requirements and nine integrated scenarios. |
+| [DGR v0.4](sdlc-working-baselines/DGR_v0.4.md) | [AIPC_DGR_v0.4.docx](https://docs.google.com/document/d/1Jl6KDoyZM6Jx2DXZzgxLuis7kzWn_gpW/edit?usp=drivesdk&ouid=115477470536220632928&rtpof=true&sd=true) | [AIPC_DGR_v0.4.md](https://docs.google.com/document/d/1rlEnVVz49KhhehPSOdzpfT13SF1bV4OV/edit?usp=drivesdk&ouid=115477470536220632928&rtpof=true&sd=true) | 32 open items. DGR-025 to DGR-032 are proposed additions. |
+| [Leadership review v1.0](stakeholder-presentations/Leadership_Presentation_v1.0.md) | [AIPC_Leadership_Presentation_v1.0.pptx](https://docs.google.com/presentation/d/17a23NmvxIsRq-nX2iVg3F4IMoQV_TLpV/edit?usp=drivesdk&ouid=115477470536220632928&rtpof=true&sd=true) | [AIPC_Leadership_Presentation_v1.0.pdf](https://drive.google.com/file/d/1nn2TEKbDcXf7Du6Uljm1rO3Nh9x1f-V-/view?usp=drivesdk) | 12 slides for the chairman. Speaker notes are embedded in the PowerPoint. |
+| [Presenter notes v1.0](stakeholder-presentations/Leadership_Presenter_Notes_v1.0.md) | [AIPC_Leadership_Presenter_Notes_v1.0.docx](https://docs.google.com/document/d/1pTPbzG6vP5IF3s4OP1_FW3mdP7gEx4NC/edit?usp=drivesdk&ouid=115477470536220632928&rtpof=true&sd=true) | [AIPC_Leadership_Presenter_Notes_v1.0.md](https://docs.google.com/document/d/1YX73munkfhencanhi2xnFa5bDwITxRJj/edit?usp=drivesdk&ouid=115477470536220632928&rtpof=true&sd=true) | Slide cues, sources and discussion prompts. |
+
+The presentation text mirrors the visible copy and tables. Use the PowerPoint and PDF for diagrams and images. Drive retains the original source papers and prior chairman presentations. The updated Markdown documents preserve the wording of the companion Word files.
+
+No test results, service roster, payment authority, signed mandate or approval to launch are established by this release. The proposed Telangana pilot requires an evidence plan. PRD §13 identifies dependent design records to revisit before implementation.
+
+## Institutional value research, IVSPR v0.1
 
 | ID | GitHub Markdown | Status |
 |---|---|---|
@@ -16,7 +33,7 @@ This register records the project assets that inform current SDLC and research, 
 
 Research originals are also in [Drive — 01 Research and Discovery](https://drive.google.com/drive/folders/1auV08jsQvZ4gBVpBk1soVtFG7nEAkW_Q).
 
-## Current SDLC design baselines
+## Earlier requirements and existing design references
 
 These are **extracted text** mirrors for indexing and version diffing. The original Drive DOCX remains the reference for figures, formatting and authority.
 
@@ -72,4 +89,4 @@ The links above are source pointers, **not** GitHub copies. Large image-based PD
 
 
 ## 2026-12-21 — Requirements handover v0.2
-[Latest stakeholder scope and SDLC handover](https://github.com/anilYerupula/AIPC/blob/main/docs/sdlc-working-baselines/AIPC_Requirements_Handover_v0.2.md) · [Drive copy](https://drive.google.com/file/d/1J8iNfBPay5j3nk3YaTyxpNe-d1Oi4_zT/view). Records service tiers, neutral referrals, removal of monthly instalments and deferred live financial integration. Read alongside preserved BRD v1.0, PRD v1.0 and DGR v0.3; next revisions pending.
+[Latest stakeholder scope and SDLC handover](https://github.com/anilYerupula/AIPC/blob/main/docs/sdlc-working-baselines/AIPC_Requirements_Handover_v0.2.md) · [Drive copy](https://drive.google.com/file/d/1J8iNfBPay5j3nk3YaTyxpNe-d1Oi4_zT/view). Records service tiers, neutral referrals, removal of monthly instalments and deferred live financial integration. Read alongside preserved BRD v1.0, PRD v1.0 and DGR v0.3. The 22 December working drafts carry these directions forward.

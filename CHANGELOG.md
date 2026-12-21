@@ -1,5 +1,13 @@
 # Changelog — AIPC Website Revamp Documentation
 
+## 2026-12-22 — Product definition and leadership review
+
+- Validated BRD v1.1 at 4bdb9ef1cd54 against handover v0.2 and project records. Retained the original files and issued a separate [review record](docs/sdlc-working-baselines/BRD_v1.1_Validation.md).
+- Added [PRD v1.1](docs/sdlc-working-baselines/PRD_v1.1.md), retaining FR-01 to FR-31 and adding FR-32 to FR-44. Proposed changes CR-001 to CR-005 cover H01–H15. Test criteria describe future verification.
+- Added [DGR v0.4](docs/sdlc-working-baselines/DGR_v0.4.md). All 32 decisions remain open, including the eight proposed additions.
+- Added the [leadership slide text](docs/stakeholder-presentations/Leadership_Presentation_v1.0.md) and [presenter notes](docs/stakeholder-presentations/Leadership_Presenter_Notes_v1.0.md). Updated the [register](docs/DOCUMENT_REGISTER.md) with the Kiwik Drive files.
+- Preserved the earlier documents, research records, architecture and prototype v1.6. This publication grants no operational authority. Services, real data transfers and financial processing remain gated.
+
 ## 2026-12-21 — Repository research documentation sync
 
 **Type:** Documentation and research records only. **No application code, deployment, governance approval, or prototype modification.**
@@ -17,7 +25,7 @@
 - Prototype v1.6 remains the current design demonstration.
 - IVSPR v0.1 is the new, separate institutional-purpose/value research programme. No research assumption silently changes the approved or working SDLC documents.
 
-## Next controlled changes (not yet made)
+## Planned work as recorded on 21 December 2026
 
 Pending: further research workstreams, user testing with consent, institutionally verified service catalogue and outcomes, legal/privacy/finance gates, approved change requests, SDLC revisions and prototype v1.7. Do not treat future planned tasks as completed.
 
