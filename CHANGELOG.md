@@ -20,3 +20,7 @@
 ## Next controlled changes (not yet made)
 
 Pending: further research workstreams, user testing with consent, institutionally verified service catalogue and outcomes, legal/privacy/finance gates, approved change requests, SDLC revisions and prototype v1.7. Do not treat future planned tasks as completed.
+
+
+## 2026-12-21 — Requirements handover v0.2
+[Latest stakeholder scope and SDLC handover](https://github.com/anilYerupula/AIPC/blob/main/docs/sdlc-working-baselines/AIPC_Requirements_Handover_v0.2.md) · [Drive copy](https://drive.google.com/file/d/1J8iNfBPay5j3nk3YaTyxpNe-d1Oi4_zT/view). Records service tiers, neutral referrals, removal of monthly instalments and deferred live financial integration. Read alongside preserved BRD v1.0, PRD v1.0 and DGR v0.3; next revisions pending.
