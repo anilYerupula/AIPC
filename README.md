@@ -52,3 +52,7 @@ Never silently overwrite the signed/working baseline or publish unverified outco
 This repository was checked as **private** on 21 December 2026. Do not commit personal data, recordings, identification materials, access tokens, passwords, confidential service cases, regulated advice, donor details or private political profiles. A privacy/security review must precede making any documentation public.
 
 For the versioned research originals, see [Drive — 01 Research and Discovery](https://drive.google.com/drive/folders/1auV08jsQvZ4gBVpBk1soVtFG7nEAkW_Q).
+
+
+## 2026-12-21 — Requirements handover v0.2
+[Latest stakeholder scope and SDLC handover](https://github.com/anilYerupula/AIPC/blob/main/docs/sdlc-working-baselines/AIPC_Requirements_Handover_v0.2.md) · [Drive copy](https://drive.google.com/file/d/1J8iNfBPay5j3nk3YaTyxpNe-d1Oi4_zT/view). Records service tiers, neutral referrals, removal of monthly instalments and deferred live financial integration. Read alongside preserved BRD v1.0, PRD v1.0 and DGR v0.3; next revisions pending.
