@@ -1,5 +1,9 @@
 # Changelog — AIPC Website Revamp Documentation
 
+## 2026-12-22 — Chairman’s website proposal v1.1
+
+Revised the [website proposal](docs/stakeholder-presentations/Chairman_Website_Proposal_v1.1.md) for direct presentation to the chairman. The slides follow a visitor, a professional and a chapter through the proposed site. They include a district dashboard and a proposed first demonstration in English and Telugu. The PowerPoint contains the presenter notes. The [document register](docs/DOCUMENT_REGISTER.md) links both audience files. Version 1.0 and the requirements baselines are unchanged.
+
 ## 2026-12-22 — Chairman’s website proposal v1.0
 
 Added the [website proposal](docs/stakeholder-presentations/Chairman_Website_Proposal_v1.0.md) and [speaking script](docs/stakeholder-presentations/Chairman_Presenter_Notes_v1.0.md). The [document register](docs/DOCUMENT_REGISTER.md) links the editable deck, PDF and printable Word notes. A district legal aid search illustrates a proposed English and Telugu demonstration in Telangana. The proposal leaves the requirements baselines and earlier presentations intact. Live services, a pilot and payments still require separate decisions.
