@@ -1,0 +1,45 @@
+# AIPC | Research Gap Analysis and Reconciliation
+**AIPC-IVSPR-04 · v0.1 · 18 December 2026 · Draft / no approvals**
+
+P0 blocks credible claims or live delivery; P1 blocks evidence-based design or scale; P2 subsequent expansion. Roles are proposed, no assignments. Every gap remains open. Evidence IDs refer to IVSPR-03, questions to IVSPR-02.
+
+## 1. Priority register
+| Gap / priority | Existing evidence and missing proof | Required closure evidence / proposed owner | Consequence / traceability |
+|---|---|---|---|
+| G01 P0 Mandate/authority | E09/E10/E34/E35 state identity; signed mandate, current approvals and scope absent | Authorized charter, appointment/delegation, dated operating policy / leadership and legal | About/identity; RQ01–02, DGR-001/006 |
+| G02 P0 Service status | E03/E11/E14/E23/E24 are proposals/baseline, not live services; website routes only | Dated catalogue, owner, eligibility, geography, SOP, staffing and recent operational case evidence / service owner | Do not claim available; RQ03/11/12, DGR-009/017 |
+| G03 P0 Actual needs | E01/E02 stakeholder observations, E06 tester; no representative needs study or real task data | Consented interviews, de-identified analytics/support logs and observation / UX lead | Personas/JTBD hypotheses only; RQ06/07/11, DGR-010 |
+| G04 P1 Inclusion | No language, disability, rural/low bandwidth validation | Accessible recruitment, assisted journeys and language testing / UX lead | IA and UX content; RQ07/25 |
+| G05 P1 Population | E13/E15/E37 distinguish definitions; no replicated current estimates | Published metadata, microdata weights, reproducible code, confidence intervals, overlaps and period / statistics lead | No market size or state headcount; RQ04/05 |
+| G06 P0 Delivery capacity | Expert model specified but no verified roster, load, SLA, supervision or complaints staffing | Credential/authorization records, signed availability and coverage, queue trials, supervision and complaints SOP / service & domain owners | No promise of response times; RQ08/14/19, DGR-005/007/009/019–024 |
+| G07 P1 Additionality | E38–E41 alternative features, no direct task comparison | Eligibility/access/cost/language/jurisdiction/quality and journey tests, unmet need / research lead | No claim of unique value; RQ09/10/11 |
+| G08 P0 Access and payments | E02/E05/E23/E26 conflict historically; paid fellowship design, public access independent; entitlements/term not formally approved | Approved terms, exception rules, clear fee/renewal/refund disclosures and independent service routes / leadership & treasury | Do not activate payments/conditional service; RQ13/18, DGR-004/014/016/018 |
+| G09 P0 Funding | Prior estimates E20/E21, BRD scenario and DGR-012; no actual budget or authorization | Signed budget, funding source, staffing rates, vendor quotes, unit-cost model and settlement controls / finance | No cost commitment; RQ15, DGR-003/008/012 |
+| G10 P1 Pilot | Telangana design baseline, proposed law/entrepreneurship options | Actual task evidence, language and jurisdiction coverage, trained staff, referral confirmation, readiness review / service owner | DGR-013 activation gate, RQ16 |
+| G11 P0 Data and safety | E23/E24/E25 specify separation and controls, not implemented/tested | Current legal applicability, DPIA-style risk assessment, consent/retention, data segregation, threat model and safety tests / privacy/security/legal | No real personal data processing; RQ17–19, DGR-011/024 |
+| G12 P0 Regulated services | E20/E21 legal/AI risks; no service-specific current counsel sign-off | Current professional rules, referral/representation limits, malpractice and liability review; accountable human / domain counsel | No autonomous regulated advice or promised representation; RQ17 |
+| G13 P1 History | E10/E12/E14 historical milestones are institutional narrative | Original archives, legislative records and peer-reviewed historical context; distinct actor attribution / historian | No inherited achievement claims; RQ20 |
+| G14 P0 Outcomes | E02 claims gig worker assistance, E09 counts, E03/E14 targets; no outcome verification | Programme reports, dates, verified outputs, independent corroboration, denominators, evidence of contribution not sole causation / institutional records owner | No impact numbers until substantiated; RQ21/26 DGR-017 |
+| G15 P1 Content/prototype | v1.6 located (E33); user reports strategic gap; no page-level re-audit yet | v1.6 and current public URL/claim inventory, content owner, review/expiry, IA mapping / content lead | No prototype change until claims disposition; RQ22/23 |
+| G16 P0 UX validation | No actual user results provided | Consented research protocol and observed task/comprehension results; accessibility and adverse-case checks / UX lead | No claimed user validation; RQ24–26 |
+
+## 2. Contradictions and reconciliation
+| Issue | Conflicting evidence | Current disposition |
+|---|---|---|
+| Membership fee | E04/E05 free membership; E02 ₹1,000 with one/two years discussed; E23/E24 ₹1,000/two years | Later baseline governs design, free account remains distinct; E26 requires formal confirmation before real payment. No public service condition. |
+| Expert model | E01/E20/E21 suggest direct interaction/booking; E23/E24/E25 private availability and consolidated internal assignment | Maintain latest model; no direct booking default. Test demand, scope, cost, expert authorization rather than reopen feature by assumption. |
+| Domain count | E45 historical six; E14 ten proposed; E21 twelve publicly described; E09 fourteen claimed; E13 fifteen dropdown options incl. catch-all and eighteen proposed; E02 approximate other counts | Different dates/units and taxonomy. Audit approved organizational verticals separately from discovery categories and registry fields. Never equate 18 proposed domains with operating capacity. |
+| Membership/scale | E02 8,000 prior network reported and 50,000 aspiration; E01 ambiguous fifty-million wording; E03 illustrative 100,000 volunteers | No verified baseline or forecast. Do not combine unique people, accounts, fellows, volunteers or office holders. |
+| Public service vs political purpose | E02 political objectives and suggested restrained pitch; E03 §10 service independent; E23 clear affiliation and no political data reuse | Transparent INC affiliation and voluntary political participation. Research is neutral; no political targeting, concealed affiliation or service-to-political conversion. |
+| Legal/health services | E12/E14 service initiatives and camps proposed; E20/E21 caution regulated domains | No claim of actual service/camps or personalized advice. Evaluate scope and lawful referral; medical care and legal representation not assumed. |
+| Historical narrative | E10/E12/E14 connect earlier Congress and India’s development to AIPC | Separate historical context, party history, government action and AIPC-specific outcomes; no institutional attribution before its founding. |
+| Estimates and modeled groups | E15 derived occupational count and low-confidence protest composition; E16/E17 no representative protest data | Reproduce occupational analysis with explicit definition, omit protest composition and political preferences; no user needs inferred from movement participation. |
+| Legacy technical issues | E04/E06/E01 dated OTP and broken page reports vs live links E36 | Presence of a page does not establish success; retest with authorized synthetic/consented accounts; no penetration test. |
+
+## 3. Data request and fieldwork dependencies
+Request authorized, de-identified or aggregate records: mandate and approvals; official current organizational and service roster; activity calendar/reports, case status and outcome definitions; published policy briefs and receipt/adoption records; analytics counts with date/definitions; membership terms and reconciliation summaries without individual payment details; expert authorization/availability aggregates; staff and budget commitments; complaints and escalation procedures; approved privacy/retention and data flows; v1.6 rendered screen/state inventory. Do not access personal records without approved purpose. Record nonavailability as evidence, not a negative institutional finding.
+
+## 4. Gate order and immediate research actions
+P0 first: mandate and service ownership; truthful public availability; legal/ethical separation; user need evidence; operational capacity; outcome proof. In parallel, WS02 official statistics and WS04 alternatives, WS08 archival verification. Then evaluate catalogue, service blueprint and risk matrix. Conduct approved primary research before claiming actual needs, test the narrative and task journeys before any v1.7 sign-off. Drafting can proceed with hypothetical, synthetic or clearly labelled planned content, but no public deployment or claim of validation.
+
+Gap closure requires evidence ID, dated reviewer, rationale, remaining limitation and impact/CR. The current register does not modify existing DGR IDs. A gap is not equivalent to a defect or an approved new requirement.
