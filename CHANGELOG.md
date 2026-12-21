@@ -1,5 +1,9 @@
 # Changelog — AIPC Website Revamp Documentation
 
+## 2026-12-22 — App feature walkthrough v1.0
+
+Added the [feature walkthrough and presenter notes](docs/stakeholder-presentations/App_Feature_Walkthrough_v1.0.md) and linked the editable PowerPoint and PDF in the [document register](docs/DOCUMENT_REGISTER.md). A fictional shop owner illustrates the proposed public guide, private follow-up, professional review, referrals, fellowship, participation and outcome tracking. No production service, real banking activity, approved pilot or baseline change follows from this demonstration.
+
 ## 2026-12-22 — Product definition and leadership review
 
 - Validated BRD v1.1 at 4bdb9ef1cd54 against handover v0.2 and project records. Retained the original files and issued a separate [review record](docs/sdlc-working-baselines/BRD_v1.1_Validation.md).
